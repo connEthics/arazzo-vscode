@@ -8,7 +8,7 @@
 |---|---|
 | `tokens.json` | Tokens au format W3C Design Tokens (DTCG 2025.10) : primitives, sémantique UI, graphe, méthodes HTTP, typographie, espacements, rayons, ombres, durées. |
 | `tokens.css` | Variables `--ce-*`. Light par défaut, dark via `[data-theme="dark"]`, `prefers-color-scheme` et `body.vscode-dark`. Contient une section **VS Code bridge**. |
-| `icon-256.png` | Icône actuelle de l'extension ramenée à 256 × 256 px, 73 Ko au lieu de 4,3 Mo. `images/icon.png` n'est pas remplacée. |
+| `icon-256.png` | Icône actuelle de l'extension ramenée à 256 × 256 px, 73 Ko au lieu de 4,3 Mo. Remplacée en 2.0.0 par le motif tissé (D5). |
 | `arazzo-mark.svg` | Proposition de symbole « tapisserie » : chaîne bleue × trame orange. |
 | `tools/gen_tokens.py` | Source unique des tokens. Génère `tokens.json` et `tokens.css` et vérifie les contrastes WCAG ; le code de sortie est 1 en cas d'échec. |
 | `tools/vscode_bg_check.py` | Contrôle des couleurs du graphe sur les fonds par défaut de VS Code (Light Modern, Dark Modern, Dark+, HC). |
@@ -431,7 +431,7 @@ Corrections nécessaires quelle que soit l'option :
 | **D2** | Bleu de référence | `#2563eb` canonique partout. Le cyan logo `#009cdf` est réservé au logo historique. Aligner le MUI (`#0284c7`) et le `blue-*` OKLCH de Tailwind 4 sur la marque (lot W0). Abandonner l'indigo/violet de la démo. | W0, A1, V2 |
 | **D3** | Palette du graphe | Celle des § 2.2 et 2.3. Changements par rapport à l'existant : input emerald → **cyan**, output amber/violet → **violet**, étape indigo → **bleu primaire**, PATCH orange → **teal**. L'orange est réservé à `async-send` et à la marque. | D1 (maquettes), G1, V2 |
 | **D4** | Licence arazzo-demo | **Option A (tout MIT)**. À défaut, option B. Dans tous les cas, `packages/*` sous MIT. | A1, C1, G1, V3 |
-| **D5** | Icône de l'extension | Court terme : `icon-256.png` (fournie). Pour la v2.0.0 : nouvelle icône dérivée de `arazzo-mark.svg`, sur fond transparent, sans texte ni document. L'actuelle est illisible à 128 px et son fond opaque est clair. | V3 |
+| **D5** | Icône de l'extension | **Décidé : en 2.0.0, `images/icon.png` est le rendu 256 px de `arazzo-mark.svg`.** Court terme : `icon-256.png` (fournie). Pour la v2.0.0 : nouvelle icône dérivée de `arazzo-mark.svg`, sur fond transparent, sans texte ni document. L'actuelle est illisible à 128 px et son fond opaque est clair. | V3 |
 | **D6** | Symbole produit | Adopter `arazzo-mark.svg`, à faire retravailler par un designer si besoin. Il remplacerait le favicon éclair de la démo. | A1, V3, W2 |
 | **D7** | Orthographe et org GitHub | « ConnEthics » partout dans la prose. Garder le slug `connEthics` de l'org, ou le renommer en `connethics` : GitHub redirige, mais les URL publiées changent. | Q1 |
 | **D8** | Intégration VS Code | Le chrome suit le thème VS Code (bridge), le graphe garde les couleurs de marque. | V2 |

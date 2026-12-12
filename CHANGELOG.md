@@ -3,7 +3,7 @@
 All notable changes to **Arazzo for VS Code — by ConnEthics** (`connethics.arazzo-vscode`) are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [2.0.0] - Unreleased
+## [2.0.0] - 2026-12-12
 
 Version 2.0 targets the **Arazzo 1.1.0** specification, published by the OpenAPI Initiative on 2026-05-17. Arazzo 1.0.x documents remain fully supported.
 
@@ -36,7 +36,7 @@ Version 2.0 targets the **Arazzo 1.1.0** specification, published by the OpenAPI
 ### Changed
 
 - **New name**: *Arazzo for VS Code — by ConnEthics* (previously *Arazzo VSCode*). The extension ID `connethics.arazzo-vscode` is unchanged.
-- New 256 px icon (73 KB instead of 4.3 MB), a Marketplace banner, and a refreshed description, keywords and categories.
+- New 256 px icon based on the woven Arazzo mark, readable at Marketplace size and on dark themes (6 KB instead of 4.3 MB), a Marketplace banner, and a refreshed description, keywords and categories.
 - Validation, the outline, completion, quick fixes and the panels share a single parse per document version (`ParseCache`).
 - The webview moved to **React 19**.
 - The ELK layout runs in a Web Worker started from a `blob:` URL. The webview Content Security Policy now allows `connect-src ${webview.cspSource}` and `worker-src blob:`, still without `unsafe-eval`. If the worker can't start, layout falls back to the main thread.
